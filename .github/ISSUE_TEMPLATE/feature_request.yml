@@ -1,0 +1,47 @@
+name: Feature Request
+description: Suggest a new feature or improvement for the campus shuttle tracking platform
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to improve campus transit? Share the details below.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem or pain point does this feature solve?
+      placeholder: e.g., Students cannot see how crowded an approaching shuttle is.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature you would like to see.
+      placeholder: e.g., Add a low/medium/high occupancy indicator on the live shuttle map.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Campus Impact
+      description: How will this benefit FUTMINNA students, drivers, or administrators?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      options:
+        - Tracking API (Backend)
+        - Mobile Client
+        - Web Dashboard
+        - Documentation / Governance
+    validations:
+      required: true
